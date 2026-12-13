@@ -1,0 +1,12 @@
+year;title;studios;producers;winner
+2008;Fast A;Studio;Producer 1;yes
+2009;Fast B;Studio;Producer 1;yes
+2010;Fast C;Studio;Producer 1;yes
+2018;Fast D;Studio;Producer 2;yes
+2019;Fast E;Studio;Producer 2;yes
+1900;Slow A;Studio;Producer 3;yes
+1999;Slow B;Studio;Producer 3;yes
+2000;Slow C;Studio;Producer 4;yes
+2099;Slow D;Studio;Producer 4;yes
+1980;Ignored;Studio;Solo Producer;
+1981;Not A Win;Studio;Producer 1;
