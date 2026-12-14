@@ -10,7 +10,7 @@ A pasta continha `Avaliação Outsera - Back-End.pdf` e `Movielist.csv`.
 
 ## Skills instaladas
 
-O `npx skills add` não completou por falha de certificado TLS ao acessar o registry do npm. As skills foram obtidas do repositório [pluginagentmarketplace/custom-plugin-java](https://github.com/pluginagentmarketplace/custom-plugin-java) e copiadas para `.agents/skills/`, com a licença do repositório.
+As skills foram obtidas do repositório [pluginagentmarketplace/custom-plugin-java](https://github.com/pluginagentmarketplace/custom-plugin-java) e copiadas para `.agents/skills/`, com a licença do repositório.
 
 | Skill | Uso neste projeto |
 | --- | --- |
