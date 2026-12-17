@@ -26,6 +26,7 @@ public interface MovieRepository extends JpaRepository<Movie, Long> {
 			FROM MovieProducer mp
 			JOIN mp.movie m
 			WHERE m.winner = true
+			ORDER BY mp.name, m.releaseYear
 			""")
 	List<ProducerWin> findWinnerYears();
 
